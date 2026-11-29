@@ -1,0 +1,59 @@
+<svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Orshot">
+<g id="Frame / 04 Features">
+<g id="04 Automate &#38; Deliver">
+<mask id="path-1-inside-1_86_224" fill="white">
+<path d="M-420.125 -279H891.875V1699H-420.125V-279Z"/>
+</mask>
+<path d="M-420.125 -279H891.875V1699H-420.125V-279Z" fill="#F8F8F9"/>
+<path d="M891.875 -279H890.875V1699H891.875H892.875V-279H891.875ZM-420.125 1699H-419.125V-279H-420.125H-421.125V1699H-420.125Z" fill="white" fill-opacity="0.08" mask="url(#path-1-inside-1_86_224)"/>
+<g id="Tabs">
+<mask id="path-3-inside-2_86_224" fill="white">
+<path d="M-419.125 -16H890.875V56H-419.125V-16Z"/>
+</mask>
+<path d="M-419.125 -16V-15H890.875V-16V-17H-419.125V-16ZM890.875 56V55H-419.125V56V57H890.875V56Z" fill="white" fill-opacity="0.08" mask="url(#path-3-inside-2_86_224)"/>
+<g id="Tab / Code &#38; API">
+<mask id="path-5-inside-3_86_224" fill="white">
+<path d="M-92.375 -15H235.375V55H-92.375V-15Z"/>
+</mask>
+<path d="M-92.375 55H-91.375V-15H-92.375H-93.375V55H-92.375Z" fill="white" fill-opacity="0.08" mask="url(#path-5-inside-3_86_224)"/>
+<g id="Icon / Code &#38; API (pixel)">
+<rect x="0.5" y="0.5" width="39" height="39" rx="11.5" fill="white" fill-opacity="0.08"/>
+<rect x="0.5" y="0.5" width="39" height="39" rx="11.5" stroke="url(#paint0_linear_86_224)"/>
+<g id="dots">
+<rect id="Rectangle" x="14" y="10" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_2" x="16" y="10" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_3" x="22" y="10" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_4" x="24" y="10" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_5" x="12" y="12" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_6" x="26" y="12" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_7" x="12" y="14" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_8" x="26" y="14" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_9" x="12" y="16" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_10" x="26" y="16" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_11" x="10" y="18" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_12" x="28" y="18" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_13" x="12" y="20" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_14" x="26" y="20" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_15" x="12" y="22" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_16" x="26" y="22" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_17" x="12" y="24" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_18" x="26" y="24" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_19" x="14" y="26" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_20" x="16" y="26" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_21" x="22" y="26" width="1.6" height="1.6" fill="#0D0D0D"/>
+<rect id="Rectangle_22" x="24" y="26" width="1.6" height="1.6" fill="#0D0D0D"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_86_224" x1="20" y1="0" x2="20" y2="40" gradientUnits="userSpaceOnUse">
+<stop stop-color="#333333"/>
+<stop offset="1" stop-color="#292828"/>
+</linearGradient>
+</defs>
+</svg>

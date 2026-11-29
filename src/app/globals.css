@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/*
+ * Brand fonts used in the Figma file:
+ *   - Suisse Int'l (Swiss Typefaces, commercial)
+ *   - Neue Montreal (Pangram Pangram, commercial)
+ *   - Alpha Lyrae (commercial display face)
+ * They are not redistributable, so they are only picked up when installed
+ * locally (local()) or when licensed .woff2 files are added to /public/fonts
+ * and an url() entry is appended below. Until then the stacks fall back to
+ * Inter (Suisse / Montreal) and Geist Pixel Square (Alpha Lyrae).
+ */
+@font-face {
+  font-family: "Suisse Intl";
+  src: local("Suisse Int'l"), local("Suisse Intl"), local("SuisseIntl-Regular");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Suisse Intl";
+  src: local("Suisse Int'l Medium"), local("Suisse Intl Medium"), local("SuisseIntl-Medium");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Neue Montreal";
+  src: local("Neue Montreal Medium"), local("NeueMontreal-Medium");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Alpha Lyrae";
+  src: local("Alpha Lyrae Medium"), local("AlphaLyrae-Medium");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@theme {
+  --font-geist: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-gmono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-suisse: "Suisse Intl", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-montreal: "Neue Montreal", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-lyrae: "Alpha Lyrae", var(--font-geist-pixel-square), ui-monospace, monospace;
+
+  --color-brand: #14a2fb;
+  --color-brand-2: #15a3fc;
+  --color-ink: #0d0d0d;
+  --color-ink-2: #050505;
+  --color-grey-50: #fafafa;
+  --color-grey-200: #e6e6e6;
+  --color-grey-300: #cccccc;
+  --color-grey-400: #a6a6a6;
+  --color-grey-500: #808080;
+  --color-grey-700: #333333;
+  --color-surface: #1f1f1f;
+  --color-surface-2: #191919;
+  --color-surface-3: #19191a;
+  --color-light: #f8f8f9;
+  --color-light-card: #f5f7fa;
+  --color-line: rgba(255, 255, 255, 0.08);
+
+  --breakpoint-xs: 30rem;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #1f1f1f;
+  color: #fafafa;
+  font-family: var(--font-suisse);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Diagonal hatching in the 64px page gutters (10px pitch, measured from Figma). */
+.hatch-dark {
+  background-color: #1f1f1f;
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 5.6px,
+    #2d2d2d 5.6px 6.9px,
+    transparent 6.9px 7.071px
+  );
+}
+.hatch-light {
+  background-color: #ffffff;
+  background-image: repeating-linear-gradient(
+    135deg,
+    transparent 0 5.6px,
+    #eaeaea 5.6px 6.9px,
+    transparent 6.9px 7.071px
+  );
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
